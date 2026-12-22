@@ -1,0 +1,8 @@
+{
+  "package": "simple_deadline",
+  "name": "SimpleDeadline",
+  "human_version": "1.0.0",
+  "min_point_version": 231000,
+  "max_point_version": 0,
+  "conflicts": []
+}
